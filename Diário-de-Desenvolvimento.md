@@ -1,4 +1,4 @@
-## 24/09/2024 - Aula 1
+## 24/09/2024 - Aula 1 ( Modelo Exemplar )
 **Presentes:** João, Maria, Pedro
 **Atividades:**
 - Configuração inicial do ambiente
