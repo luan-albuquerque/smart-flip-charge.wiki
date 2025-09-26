@@ -25,7 +25,7 @@ Ambas as tarefas exigem um profundo envolvimento com o **Android Open Source Pro
   - Garantir que o ambiente de baixo nível (Pre-Boot) funcione corretamente para renderizar a animação no framebuffer do dispositivo.
 
 #### **2. Engenheiro de Animação (C++ / Gráficos)**
-<img width="173" height="259" alt="image" src="https://github.com/user-attachments/assets/0815db10-884a-488b-a082-8a9d8c0c83d2" />
+<img width="173" height="259" alt="image" src="https://github.com/user-attachments/assets/0815db10-884a-488b-a082-8a9d8c0c83d2" /><img width="177" height="265" alt="image" src="https://github.com/user-attachments/assets/f6f3b262-3fbe-4618-93ff-2f7a919367f9" />
 
 
 - **Responsabilidade**: Criar a animação de carregamento em C++.
