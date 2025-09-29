@@ -112,6 +112,52 @@ Se você quiser mudar os PNGs de bateria:
 - Coloque seus arquivos lá, com mesmos nomes dos originais (battery_10.png, battery_20.png…).
 - O build system vai usar os do overlay em vez dos do system/core/healthd/images/.
 
+***
+
+## O que é o Charger Mode
+
+O Charger Mode é um modo especial de operação do Android que acontece quando o dispositivo está desligado e você conecta o carregador.
+* O Android completo não é iniciado (nada de Zygote, SystemServer, serviços de apps).
+* Apenas um ambiente mínimo de kernel + init + charger é carregado.
+* A única função é mostrar a animação de carregamento da bateria e controlar energia básica.
+
+### Como funciona o fluxo
+
+1. Bootloader → Kernel
+> * O bootloader detecta o carregador conectado.
+> * Kernel Linux é iniciado.
+1. Init
+> * O processo init do Android sobe e executa scripts (init.rc).
+> * Ele detecta que o device está em charger mode.
+> * Em vez de iniciar o Android completo, chama:
+
+> `/system/bin/charger`
+
+### Binário charger
+
+> * Local do código-fonte: system/core/healthd/charger/
+> * Compilado em /system/bin/charger
+> * Escrito em C/C++, usa:
+   > * minui → biblioteca mínima para desenhar imagens no framebuffer.  
+   > * healthd → serviço que lê dados de bateria via sysfs (/sys/class/power_supply/*).
+
+### O que o charger faz
+
+Lê:
+  * battery/capacity → % da bateria
+  * battery/status → Charging, Full, etc.
+
+Desenha imagens no framebuffer:
+
+  * Ícones de bateria (battery_10.png, battery_20.png…)
+  * Ou uma animação customizada.
+
+Atualiza periodicamente até o device ser ligado ou o cabo removido.
+
+
+O Charger Mode é um mini-sistema dentro do Android, controlado pelo binário /system/bin/charger, que roda antes do Android completo subir e serve apenas para exibir a animação de carregamento enquanto o telefone está desligado.
+
+
 
 
 
