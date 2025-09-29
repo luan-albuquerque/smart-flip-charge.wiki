@@ -43,3 +43,45 @@ Mas você pode simular nível de bateria
 `adb shell dumpsys battery set level 50`
 
 `adb shell dumpsys battery set status 2   # charging`
+
+
+
+##Arquivos principais do charger mode
+### Binário charger
+
+- Local do código:
+`system/core/healthd/charger/`
+
+- Principais arquivos:
+
+ - charger.cpp → lógica principal
+ - healthd_mode_charger.cpp → loop e integração com minui
+ - animation.cpp / animation.h → tratamento da sequência de imagens
+
+- Build resultante:
+`out/target/product/<device>/system/bin/charger`
+
+## Biblioteca gráfica minui
+
+- Local: system/core/minui/
+- Usada para desenhar imagens no framebuffer (/dev/graphics/fb0).
+- Trabalha com bitmaps simples (.png ou .raw).
+
+## Imagens da animação
+
+Dependem do device (AOSP puro ou vendor):
+
+- AOSP base (genérico/emulador):
+`system/core/healthd/images/`
+
+- Device tree (vendor específico):
+`device/<vendor>/<codename>/charger/res/images/`
+Exemplo no Moto G100 seria algo como:
+`device/motorola/nio/charger/res/images/`
+
+Nomes comuns:
+
+- battery_0.png, battery_10.png, ... battery_100.png → níveis da bateria
+- charging.png ou frames charging_anim_0.png, charging_anim_1.png...
+
+
