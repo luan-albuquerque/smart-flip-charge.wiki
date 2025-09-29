@@ -22,10 +22,9 @@
 - Pesquisa Geral sobre a animação, manipulação do binário charger, como funcionar o binário charger, o processo do framebuffer com o minui.
 
 **Problemas encontrados:**
-- 
 
 **Screenshots:**
-![Registro de Pesquisa e Documentação](https://github.com/user-attachments/assets/2807bb13-ec2b-4784-8321-da06d6be1fc2)
+[Registro de Pesquisa e Documentação](https://github.com/user-attachments/assets/2807bb13-ec2b-4784-8321-da06d6be1fc2)
 
 **Próximos passos:**
 - Realizar modificações mínimas para testar a manipulação do charger no aosp e ver como ele vai reagir no emulador
