@@ -15,8 +15,9 @@ Ambas as tarefas exigem um profundo envolvimento com o **Android Open Source Pro
 ### **Sub-equipe Animação de Carregamento (2 Pessoas)**
 
 #### **1. Engenheiro de Build e Ambiente (Foco Animação)**
-<img width="172" height="261" alt="image" src="https://github.com/user-attachments/assets/cffa4f9e-e667-4d23-9bc6-2df4c924c9f3" />
  
+<img width="171" height="266" alt="image" src="https://github.com/user-attachments/assets/67c8aaff-5d5f-4f62-8ff8-7d87cb5d235e" />  
+
 - **Responsabilidade**: Criar o ambiente de desenvolvimento e garantir um fluxo de trabalho rápido.
 - **Tarefas**:
   - Configurar um build customizado do AOSP para o emulador Android.
@@ -39,8 +40,7 @@ Ambas as tarefas exigem um profundo envolvimento com o **Android Open Source Pro
 ### **Sub-equipe Rotação Contextual (3 Pessoas)**
 
 #### **1. Arquiteto de Framework (Líder da Sub-equipe Rotação)**
-
-<img width="171" height="266" alt="image" src="https://github.com/user-attachments/assets/67c8aaff-5d5f-4f62-8ff8-7d87cb5d235e" /> 
+<img width="170" height="261" alt="image" src="https://github.com/user-attachments/assets/61b794b2-b93b-4bab-aa85-baf67229de00" />
 
 - **Responsabilidade**: Projetar a solução de detecção de vídeo e definir a arquitetura da rotação contextual.
 - **Tarefas**:
@@ -49,7 +49,7 @@ Ambas as tarefas exigem um profundo envolvimento com o **Android Open Source Pro
   - Trabalhar com a equipe para garantir que a rotação de tela seja ativada apenas quando um vídeo estiver sendo reproduzido.
 
 #### **2. Engenheiro de Serviço de Sistema (Implementação Rotação)**
-
+<img width="172" height="261" alt="image" src="https://github.com/user-attachments/assets/cffa4f9e-e667-4d23-9bc6-2df4c924c9f3" />
 
 - **Responsabilidade**: Implementar os mecanismos de detecção de vídeo.
 - **Tarefas**:
