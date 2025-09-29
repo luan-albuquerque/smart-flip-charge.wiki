@@ -9,3 +9,22 @@ https://source.android.com/docs/core/perf/health?utm_source=chatgpt.com&hl=pt-br
 Código-fonte oficial do módulo charger em system/core/healthd/charger.cpp, que mostra a lógica usada no modo charger e como o binário é organizado.
 
 https://android.googlesource.com/platform/system/core/%2B/pie-dev/healthd/charger.cpp?utm_source=chatgpt.com
+
+
+## Conceito: Charger Mode no Emulador
+
+- O charger mode roda fora do Android, iniciado pelo init.
+- Ele chama diretamente o binário /system/bin/charger em vez de iniciar o Zygote/SystemServer.
+- No emulador, você pode “enganar” o init.rc para rodar só o charger, acelerando o ciclo de teste.
+
+
+### Binário charger
+
+Código: system/core/healthd/charger/
+Para compilar só ele:
+`m charger`
+Resultado: out/target/product/<emulador>/system/bin/charger
+
+
+
+
