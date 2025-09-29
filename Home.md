@@ -49,7 +49,7 @@ Ambas as tarefas exigem um profundo envolvimento com o **Android Open Source Pro
   - Trabalhar com a equipe para garantir que a rotação de tela seja ativada apenas quando um vídeo estiver sendo reproduzido.
 
 #### **2. Engenheiro de Serviço de Sistema (Implementação Rotação)**
-<img width="170" height="261" alt="image" src="https://github.com/user-attachments/assets/61b794b2-b93b-4bab-aa85-baf67229de00" />
+<img width="177" height="266" alt="image" src="https://github.com/user-attachments/assets/76959b43-1730-4970-abbe-96fdfb80acb0" />
 
 - **Responsabilidade**: Implementar os mecanismos de detecção de vídeo.
 - **Tarefas**:
@@ -58,7 +58,7 @@ Ambas as tarefas exigem um profundo envolvimento com o **Android Open Source Pro
   - Trabalhar com o engenheiro de integração para testar e depurar a funcionalidade no emulador e em dispositivos reais.
 
 #### **3. Engenheiro de Integração e Testes Finais**
-<img width="177" height="266" alt="image" src="https://github.com/user-attachments/assets/76959b43-1730-4970-abbe-96fdfb80acb0" />
+<img width="170" height="261" alt="image" src="https://github.com/user-attachments/assets/61b794b2-b93b-4bab-aa85-baf67229de00" />
 
 - **Responsabilidade**: Unificar as soluções de animação e rotação, além de validar a solução completa.
 - **Tarefas**:
