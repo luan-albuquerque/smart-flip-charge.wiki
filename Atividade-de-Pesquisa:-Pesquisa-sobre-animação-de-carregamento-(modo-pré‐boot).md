@@ -61,13 +61,13 @@ Mas você pode simular nível de bateria
 - Build resultante:
 `out/target/product/<device>/system/bin/charger`
 
-## Biblioteca gráfica minui
+### Biblioteca gráfica minui
 
 - Local: system/core/minui/
 - Usada para desenhar imagens no framebuffer (/dev/graphics/fb0).
 - Trabalha com bitmaps simples (.png ou .raw).
 
-## Imagens da animação
+### Imagens da animação
 
 Dependem do device (AOSP puro ou vendor):
 
@@ -83,5 +83,43 @@ Nomes comuns:
 
 - battery_0.png, battery_10.png, ... battery_100.png → níveis da bateria
 - charging.png ou frames charging_anim_0.png, charging_anim_1.png...
+
+### Init scripts
+
+- Arquivo principal: system/core/rootdir/init.rc
+- Pode ter variantes: init.<device>.rc
+- Ele é quem define se o sistema inicia o Android normal ou o charger:
+
+on charger
+    class_start charger
+
+## Overlay
+
+Overlay = substituir recursos sem mexer no código-fonte original.
+Funciona igual a overlays de framework-res.
+
+### Estrutura do overlay
+No device tree:
+`device/<vendor>/<codename>/overlay/frameworks/base/core/res/res/drawable/`
+ou, no caso do charger:
+`device/<vendor>/<codename>/charger/res/images/`
+
+### Exemplo de substituição
+
+Se você quiser mudar os PNGs de bateria:
+
+- Crie device/<vendor>/<codename>/charger/res/images/
+- Coloque seus arquivos lá, com mesmos nomes dos originais (battery_10.png, battery_20.png…).
+- O build system vai usar os do overlay em vez dos do system/core/healthd/images/.
+
+
+
+
+
+
+
+
+
+
 
 
