@@ -41,4 +41,5 @@ O emulador pode não emular carga real (bateria fixa).
 Mas você pode simular nível de bateria
 
 `adb shell dumpsys battery set level 50`
+
 `adb shell dumpsys battery set status 2   # charging`
