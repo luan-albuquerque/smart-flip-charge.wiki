@@ -25,6 +25,20 @@ Para compilar só ele:
 `m charger`
 Resultado: out/target/product/<emulador>/system/bin/charger
 
+### Assets da animação
 
+Normalmente ficam em:
 
+`system/core/healthd/images/`
 
+ou overlays do device tree `(device/<vendor>/<codename>/charger/res/images/)`
+
+Você pode trocar os PNGs e rebuildar só o charger.
+
+###c Limitações no emulador
+
+O emulador pode não emular carga real (bateria fixa).
+Mas você pode simular nível de bateria
+
+`adb shell dumpsys battery set level 50`
+`adb shell dumpsys battery set status 2   # charging`
