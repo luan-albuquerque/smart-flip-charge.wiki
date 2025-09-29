@@ -18,10 +18,13 @@
 
 ## 29/09/2024 - Dia 1 
 
-**Presentes:** Luan
+**Presentes:**  
+
+* Luan Albuquerque
+
 **Atividades:**
 
-- Pesquisa Geral sobre a animação, manipulação do binário charger, como funcionar o binário charger, o processo do framebuffer com o minui.
+* Pesquisa Geral sobre a animação, manipulação do binário charger, como funcionar o binário charger, o processo do framebuffer com o minui.
 
 **Problemas encontrados:**
 
