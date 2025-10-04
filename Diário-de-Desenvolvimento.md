@@ -34,3 +34,37 @@
 
 **Próximos passos:**
 - Realizar modificações mínimas para testar a manipulação do charger no aosp e ver como ele vai reagir no emulador
+
+
+## 01/09/2024 - Dia 2
+
+**Presentes:** Gabriel
+**Atividades:**
+- Configuração inicial do ambiente
+- Tentativa de build do LineageOS
+- Compilção no MOTO G100
+
+**Problemas encontrados:**
+
+**Screenshots:**
+
+**Próximos passos:**
+
+
+
+
+
+
+
+## 03/09/2024 - Dia 3
+
+**Presentes:** Luan
+**Atividades:**
+
+
+**Problemas encontrados:**
+
+**Screenshots:**
+
+**Próximos passos:**
+
