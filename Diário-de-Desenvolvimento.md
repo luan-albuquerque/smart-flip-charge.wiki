@@ -38,11 +38,12 @@
 
 ## 01/09/2024 - Dia 2
 
-**Presentes:** Gabriel
+**Presentes:** Gabriel, Nilton
 **Atividades:**
 - Configuração inicial do ambiente
 - Tentativa de build do LineageOS
-- Compilção no MOTO G100
+- Compilação no MOTO G100
+
 
 **Problemas encontrados:**
 
