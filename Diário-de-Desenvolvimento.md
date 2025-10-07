@@ -69,3 +69,35 @@
 
 **Próximos passos:**
 
+
+
+## 06/09/2024 - Dia 4
+
+**Presentes:** Luan, Nilton, Gabriel, Alexsandre
+**Atividades:**
+- Modificar e Realizar testes de Binário Charger
+   - Crie uma nova função utilizando ferramentas do minui gr_text para exibir dados de texto ao carregar
+- Emular carregamento no emulador 
+   * Foi usado adb shell
+- Validar Aplicação de Rotação Contextual
+
+
+**Problemas encontrados:**
+
+- Não conseguimos realizar a consulta de LOGs com celular desligado
+   -> Solução: ( Matheus ajudou com comando: emulador -verbose -kernel-show )
+
+**Screenshots:**
+
+![WhatsApp Image 2025-10-06 at 23 24 33 (3)](https://github.com/user-attachments/assets/c6675311-232c-4cfe-b2f9-f1079211280a)
+![WhatsApp Image 2025-10-06 at 23 24 33 (2)](https://github.com/user-attachments/assets/6787ebe4-8bf2-4d92-97f1-42093015c356)
+![WhatsApp Image 2025-10-06 at 23 24 33 (1)](https://github.com/user-attachments/assets/431dab18-7cfa-46a5-9878-089fcda3e36d)
+![WhatsApp Image 2025-09-29 at 13 23 13](https://github.com/user-attachments/assets/c834dbda-f913-49ad-8164-36d0c03f7fe6)
+
+
+
+
+**Próximos passos:**
+
+-
+
