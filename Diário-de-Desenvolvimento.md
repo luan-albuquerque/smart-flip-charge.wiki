@@ -36,6 +36,23 @@
 - Realizar modificações mínimas para testar a manipulação do charger no aosp e ver como ele vai reagir no emulador
 
 
+**NILTON**
+
+**Atividades:**
+
+* Pesquisa Geral como funciona a rotacao no AOSP.
+
+**Problemas encontrados:**
+
+**Screenshots:**
+
+![Registro de Pesquisa e Documentação]()
+- https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/services/core/java/com/android/server/policy/PhoneWindowManager.java?q=phonewindowmanager
+
+**Próximos passos:**
+- Entender se o arquivo suspeito encontrado na primeira pesquisa faz o comportamento de rotacao.
+
+
 ## 01/09/2024 - Dia 2
 
 **Presentes:** Gabriel, Nilton
