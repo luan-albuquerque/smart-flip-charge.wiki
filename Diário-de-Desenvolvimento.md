@@ -60,6 +60,7 @@
 - Configuração inicial do ambiente
 - Tentativa de build do LineageOS
 - Compilação no MOTO G100
+- tentativa de rotacao fazendo o over
 
 
 **Problemas encontrados:**
@@ -68,6 +69,23 @@
 
 **Próximos passos:**
 
+
+**NILTON**
+
+**Atividades:**
+
+* Tentativa de fazer overlay do arquivo para testar a mudanca de comportamento no AOSP na nova classe encontrada pelo logcat interagindo com o botao de rotacao RotationButtonController
+
+**Problemas encontrados:**
+- nao e possivel fazer overlay e preciso alterar diretamente no AOSP.
+
+**Screenshots:**
+
+![Registro de Pesquisa e Documentação]()
+- https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/packages/SystemUI/shared/src/com/android/systemui/shared/rotation/RotationButtonController.java?q=rotationbuttoncontroller
+
+**Próximos passos:**
+- Entender se ha mudanca de comportamento.
 
 
 
@@ -85,6 +103,25 @@
 **Screenshots:**
 
 **Próximos passos:**
+
+**NILTON**
+
+**Atividades:**
+
+* Alterando diretamento no AOSP os arquivo RotationButtonController , RotationButton , RotationPolicyUtil e tentando compreender a funcao de cada classe.
+
+**Problemas encontrados:**
+- as tentativas de alteracoes de comportamento nao foram o suficiente pois o simulador nao tem nenhum app que de fato rotaciona dificultando o debug.
+
+**Screenshots:**
+
+![Registro de Pesquisa e Documentação]()
+- https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/packages/SystemUI/shared/src/com/android/systemui/shared/rotation/RotationPolicyUtil.kt
+- https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/packages/SystemUI/shared/src/com/android/systemui/shared/rotation/RotationButton.java
+- https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/packages/SystemUI/shared/src/com/android/systemui/shared/rotation/RotationButtonController.java
+
+**Próximos passos:**
+- Buscar as funcoes que alteram o comportamento do dispositivo em relacao a rotacao.
 
 
 
@@ -112,6 +149,25 @@
 
 
 **Próximos passos:**
+
+
+
+**NILTON**
+
+**Atividades:**
+
+* Pesquisa Geral como funciona a rotacao no AOSP e dado o arquivo encontrado tentar disparar por uma intent o evento de rotacao encontrado na classe RotationPolicy, que possui os metodos de rotacao.
+
+**Problemas encontrados:**
+
+**Screenshots:**
+
+![Registro de Pesquisa e Documentação]()
+- https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/core/java/com/android/internal/view/RotationPolicy.java;drc=61197364367c9e404c7da6900658f1b16c42d0da;l=40
+
+**Próximos passos:**
+- testar se no dispositivo real a rotacao funciona ao ser disparado por uma intent no service do sistema.
+
 
 -
 
