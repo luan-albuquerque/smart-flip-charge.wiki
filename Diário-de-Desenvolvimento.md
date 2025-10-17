@@ -188,9 +188,8 @@
 
 ## 13/09/2024 - Dia 7
 
-**Presentes:** Luan, Nilton, Gabriel, Alexsandre
+**Presentes:** Suelen
 
- - Teste de implementação no device
 
 ## 15/09/2024 - Dia 8
 
@@ -198,3 +197,8 @@
 
  - Teste de implementação no device
 
+## 15709/2024 - Dia 9
+
+**Presentes:** Luan, Nilton, Gabriel, 
+
+ - Teste de implementação no device
