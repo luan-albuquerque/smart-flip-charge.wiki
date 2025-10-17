@@ -172,14 +172,14 @@
 -
 
 
-## 08/09/2024 - Dia 5
+## 08/10/2024 - Dia 5
 
 **Presentes:** Luan, Nilton, Gabriel, Alexsandre
 
  - Teste de implementação no device
 
 
-## 10/09/2024 - Dia 6
+## 10/10/2024 - Dia 6
 
 **Presentes:** Luan, Nilton, Gabriel, Alexsandre
 
@@ -191,13 +191,35 @@
 **Presentes:** Suelen
 
 
-## 15/09/2024 - Dia 8
+## 15/10/2024 - Dia 8
 
 **Presentes:** Luan, Nilton, Gabriel, Alexsandre
 
- - Teste de implementação no device
 
-## 15709/2024 - Dia 9
+**NILTON**
+
+**Atividades:**
+
+* Pesquisa Geral das classes disparadas durante um video no youtube.
+
+**Problemas encontrados:**
+
+**Screenshots:**
+<img width="650" height="533" alt="image" src="https://github.com/user-attachments/assets/f92752c4-05c3-4772-b84f-8cb04dd34391" />
+
+![Registro de Pesquisa e Documentação]()
+- https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/services/core/java/com/android/server/media/MediaSessionService.java;l=302;bpv=0;bpt=1
+
+- a  função  void onSessionPlaybackStateChanged é disparada no inicio do video.
+- log: 2025-10-10 19:14:34.771 1788-4683 MediaSessionService system_server D onSessionPlaybackStateChanged: record=com.google.android.youtube/YouTube playerlib/9 (userId=0) playbackState=PlaybackState 
+
+
+
+**Próximos passos:**
+- Entender se implementado a intent na funçao o device rotaciona.
+
+
+## 17/10/2024 - Dia 9
 
 **Presentes:** Luan, Nilton, Gabriel, 
 
