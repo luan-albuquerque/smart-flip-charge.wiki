@@ -172,8 +172,6 @@ Os seguintes comandos `am broadcast` são usados para enviar a `Intent` que noss
     ```
 
 O valor do extra `rotation_angle` corresponde às constantes da classe `android.view.Surface` (`ROTATION_0` = 0, `ROTATION_90` = 1, etc.).
-Claro, aqui está o parágrafo sobre depuração para adicionar à sua documentação.
-
 -----
 
 ## 4\. Depuração e Verificação
