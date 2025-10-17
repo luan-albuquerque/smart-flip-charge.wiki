@@ -171,3 +171,30 @@
 
 -
 
+
+## 08/09/2024 - Dia 5
+
+**Presentes:** Luan, Nilton, Gabriel, Alexsandre
+
+ - Teste de implementação no device
+
+
+## 10/09/2024 - Dia 6
+
+**Presentes:** Luan, Nilton, Gabriel, Alexsandre
+
+ - Teste de implementação no device
+
+
+## 13/09/2024 - Dia 7
+
+**Presentes:** Luan, Nilton, Gabriel, Alexsandre
+
+ - Teste de implementação no device
+
+## 15/09/2024 - Dia 8
+
+**Presentes:** Luan, Nilton, Gabriel, Alexsandre
+
+ - Teste de implementação no device
+
