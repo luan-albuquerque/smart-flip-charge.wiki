@@ -224,3 +224,21 @@
 **Presentes:** Luan, Nilton, Gabriel, 
 
  - Teste de implementação no device
+
+
+## 20/10/2024 - Dia 10
+
+**Presentes:**  
+
+
+
+## 22/10/2024 - Dia 9
+
+**Presentes:** Luan, Suelen, Alexandre, Nilton
+
+ - ### Animação de Carregamento
+   - Após o sucesso de modificar a porcentagem de carregamento no AOSP pela nossa colega Suelen, foi realizado a adição de um Texto Comum "DevTitans2025" e Data e Hora.
+   
+ 
+ 
+
