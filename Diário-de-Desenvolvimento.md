@@ -232,30 +232,56 @@
 
 
 
-## 22/10/2024 - Dia 9
-
-**Presentes:** Luan, Suelen, Alexandre, Nilton
-
- - ### Animação de Carregamento
-   - Após o sucesso de modificar a porcentagem de carregamento no AOSP pela nossa colega Suelen, foi realizado a adição de um Texto Comum "DevTitans2025" e Data e Hora.
-   
-<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/17586342-9bed-48c0-9d2c-6f00045df294" />
-
-
-# 29/10/2024 - Dia 10  
+## 22/10/2024 - Dia 9  
 
 **Presentes:** Luan, Suelen, Gabriel, Nilton  
 
 ---
 
-## 🧩 Atividades  
+### 🧩 Atividades  
+- Continuidade do desenvolvimento da **animação de carregamento** do sistema.  
+- Após o sucesso da modificação da **porcentagem de carregamento** no AOSP, realizada pela colega **Suelen**, iniciamos a implementação de novas funções para exibir informações adicionais na tela.  
+- Criação da função `draw_header`, responsável por exibir o texto **"DevTitans2025"** no topo da tela.  
+- Criação da função `draw_date`, responsável por exibir **data e hora** durante o carregamento.  
+- Compilação e execução para teste das novas funções.  
+
+---
+
+### ⚙️ Problemas Encontrados  
+- Durante o teste, a **data e hora** foram exibidas, porém de forma **quebrada e desalinhada**, aparecendo na parte **superior direita** da tela (Figura 1).  
+- O texto do **header (“DevTitans2025”)** não foi exibido.  
+- Ainda não foi possível identificar a causa exata do problema de **posicionamento** nem da **ausência do texto** — podendo estar relacionada à forma de renderização da fonte ou à sequência de chamadas de desenho na tela.  
+- Foi definido que, nas próximas aulas, será feita uma análise mais detalhada da função de renderização para entender o motivo do erro.  
+
+---
+
+### 🖼️ Screenshots  
+
+| Figura | Descrição | Imagem |
+|:-------|:-----------|:-------|
+| **1** | Exibição incorreta da data no topo superior direito | ![Figura 1](https://github.com/user-attachments/assets/17586342-9bed-48c0-9d2c-6f00045df294) |
+
+---
+
+## 🔜 Próximos Passos  
+- Ajustar o posicionamento da data e hora na tela de carregamento.  
+- Verificar o motivo pelo qual o texto do `draw_header` não está sendo exibido.  
+- Revisar a ordem de execução das funções de renderização (`draw_header`, `draw_date`, `draw_percent`).  
+- Recompilar e testar novamente para validar as correções.  
+## 29/10/2024 - Dia 10  
+
+**Presentes:** Luan, Suelen, Gabriel, Nilton  
+
+---
+
+### 🧩 Atividades  
 - Investigação e ajuste da animação de carregamento  
 - Testes de exibição de data e hora na tela inicial  
 - Criação da função auxiliar `draw_version` para exibição de versão  
 
 ---
 
-## ⚙️ Problemas Encontrados  
+### ⚙️ Problemas Encontrados  
 - Ao tentar ajustar a **data e hora**, identificamos que a **fonte utilizada na tela de carregamento** era específica para exibição de **percentual** (Figura 1).  
 - Suspeitamos que o texto esperado no **header** — originalmente exibido pela função `draw_header` (“DevTitans2025/1”) — estava sendo renderizado incorretamente, mostrando apenas os números (“2025 1”), conforme Figura 2.  
 - Durante os testes, observamos que a função `draw_percent`, responsável por renderizar o percentual de carregamento, era executada **por último** (Figura 3).  
@@ -269,7 +295,7 @@
 
 ---
 
-## 🖼️ Screenshots  
+### 🖼️ Screenshots  
 
 | Figura | Descrição | Imagem |
 |:-------|:-----------|:-------|
@@ -281,7 +307,7 @@
 
 ---
 
-## 🔜 Próximos Passos  
+### 🔜 Próximos Passos  
 - Testar a função `draw_version` na próxima compilação (31/10/2025)  
 - Validar a exibição simultânea do **header**, **data** e **hora**  
 - Confirmar se o uso de **`sys_font`** corrige a renderização dos textos  
