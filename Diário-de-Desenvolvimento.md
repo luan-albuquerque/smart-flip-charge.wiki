@@ -239,6 +239,55 @@
  - ### Animação de Carregamento
    - Após o sucesso de modificar a porcentagem de carregamento no AOSP pela nossa colega Suelen, foi realizado a adição de um Texto Comum "DevTitans2025" e Data e Hora.
    
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/17586342-9bed-48c0-9d2c-6f00045df294" />
+
+
+# 29/10/2024 - Dia 10  
+
+**Presentes:** Luan, Suelen, Gabriel, Nilton  
+
+---
+
+## 🧩 Atividades  
+- Investigação e ajuste da animação de carregamento  
+- Testes de exibição de data e hora na tela inicial  
+- Criação da função auxiliar `draw_version` para exibição de versão  
+
+---
+
+## ⚙️ Problemas Encontrados  
+- Ao tentar ajustar a **data e hora**, identificamos que a **fonte utilizada na tela de carregamento** era específica para exibição de **percentual** (Figura 1).  
+- Suspeitamos que o texto esperado no **header** — originalmente exibido pela função `draw_header` (“DevTitans2025/1”) — estava sendo renderizado incorretamente, mostrando apenas os números (“2025 1”), conforme Figura 2.  
+- Durante os testes, observamos que a função `draw_percent`, responsável por renderizar o percentual de carregamento, era executada **por último** (Figura 3).  
+  - Acreditamos que isso impedia o cálculo correto das variáveis de posicionamento da data, que deveria aparecer logo abaixo do percentual.  
+- Após ajustar a ordem de execução e recompilar, obtivemos sucesso na exibição da **data** (Figura 4).  
+  - No entanto, o **header** ainda não foi exibido corretamente.  
+- Investigando as fontes de texto, identificamos a possibilidade de criar textos com o uso de **`sys_font`**.  
+  - Dessa forma, foi criada a nova função `draw_version`, que deverá resolver o problema.  
+- Há também a suspeita de que **compilações rápidas** não estejam aplicando modificações simples, o que motivou a criação dessa função auxiliar (Figura 5).  
+- O teste final foi adiado para o dia **31/10/2025**, devido à demora no processo de compilação e ao encerramento da aula.  
+
+---
+
+## 🖼️ Screenshots  
+
+| Figura | Descrição | Imagem |
+|:-------|:-----------|:-------|
+| **1** | Fonte utilizada apenas para percentual | ![Figura 1](https://github.com/user-attachments/assets/21106d11-7136-4290-8af4-80bfb07bfa55) |
+| **2** | Texto do header exibido incorretamente (“2025 1”) | ![Figura 2](https://github.com/user-attachments/assets/17586342-9bed-48c0-9d2c-6f00045df294) |
+| **3** | Execução final da função `draw_percent` | ![Figura 3](https://github.com/user-attachments/assets/ca77af1b-62ec-45f1-8837-e8c09cd048a0) |
+| **4** | Data exibida corretamente após compilação | ![Figura 4](https://github.com/user-attachments/assets/702c21bf-8144-40fb-ae22-32dd1ace94c1) |
+| **5** | Implementação da função `draw_version` | ![Figura 5](https://github.com/user-attachments/assets/c64aaa17-3ea3-4809-901a-82a806174673) |
+
+---
+
+## 🔜 Próximos Passos  
+- Testar a função `draw_version` na próxima compilação (31/10/2025)  
+- Validar a exibição simultânea do **header**, **data** e **hora**  
+- Confirmar se o uso de **`sys_font`** corrige a renderização dos textos  
+
+---
+
  
  
 
