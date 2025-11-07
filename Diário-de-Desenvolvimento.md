@@ -206,7 +206,8 @@
 ---
 
 **Próximos Passos**  
-- Subir imagem para Moto G100 
+- Subir imagem para Moto G100
+- Tentar compilar alterações de rotação ou animação
 
 ---
 
@@ -221,28 +222,39 @@
 **Presentes:** Luan, Nilton, Gabriel, Alexsandre
 
 
-**NILTON**
+---
 
-**Atividades:**
+**Atividades  **
+- Pesquisa geral das classes disparadas durante um video no youtube.
+- Tentativa falha de compilação da imagem do Lineage OS com alterações iniciais de rotação
 
-* Pesquisa Geral das classes disparadas durante um video no youtube.
+---
 
-**Problemas encontrados:**
-
-**Screenshots:**
-<img width="650" height="533" alt="image" src="https://github.com/user-attachments/assets/f92752c4-05c3-4772-b84f-8cb04dd34391" />
-
-![Registro de Pesquisa e Documentação]()
+**Registro de Pesquisa e Documentação  **
 - https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/services/core/java/com/android/server/media/MediaSessionService.java;l=302;bpv=0;bpt=1
-
 - a  função  void onSessionPlaybackStateChanged é disparada no inicio do video.
 - log: 2025-10-10 19:14:34.771 1788-4683 MediaSessionService system_server D onSessionPlaybackStateChanged: record=com.google.android.youtube/YouTube playerlib/9 (userId=0) playbackState=PlaybackState 
 
 
+**Problemas Encontrados**   
+- Falha na compilação da imagem do Lineage OS devido a incompatibilidade de classes do AOSP puro e Lineage OS
 
-**Próximos passos:**
+---
+
+**Screenshots  **
+
+| Figura | Descrição | Imagem |
+|:-------|:-----------|:-------|
+| **1** | Falha de compilação com alterações iniciais de rotação | ![Figura 1](https://github.com/user-attachments/assets/934b81c6-00db-4946-b827-8d5f887a427b) |
+| **2** | Problemas com estudos de rotação | ![Figura 2](https://github.com/user-attachments/assets/f92752c4-05c3-4772-b84f-8cb04dd34391
+) |
+---
+
+**Próximos Passos**  
+- Estudos feito em arquivos do Lineage OS para adaptar código do AOSP para Lineage OS
 - Entender se implementado a intent na funçao o device rotaciona.
 
+---
 
 ## 17/10/2024 - Dia 9
 
