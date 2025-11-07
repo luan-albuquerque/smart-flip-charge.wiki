@@ -183,7 +183,32 @@
 
 **Presentes:** Luan, Nilton, Gabriel, Alexsandre
 
- - Teste de implementação no device
+---
+
+**Atividades  **
+- Sincronização do Lineage OS
+- Compilação bem sucedida da imagem do Lineage OS (Android 14)
+
+---
+
+**Problemas Encontrados**   
+- Falha na compilação da imagem do Lineage OS devido a um aplicativo que não instalou corretamente, o **android_external_chromium-webview**. Tentar deletá-lo e sincronizar novamente ocasionava no mesmo erro. Mateus auxiliou indicando a cópia do apk manualmente, no próprio repositório [dele](https://github.com/LineageOS/android_external_chromium-webview).
+
+---
+
+**Screenshots  **
+
+| Figura | Descrição | Imagem |
+|:-------|:-----------|:-------|
+| **1** | Repositório do **android_external_chromium-webview** que não instalou corretamente com a sincronização do repositório, ocasionando falha na compilação | ![Figura 1](https://github.com/user-attachments/assets/289dfd62-178d-437a-b158-74581ea1ac29) |
+| **2** | Compilação bem sucedida | ![Figura 2](https://github.com/user-attachments/assets/cfceec39-e036-404c-aff0-3ab9420d1ab9) |
+
+---
+
+**Próximos Passos**  
+- Subir imagem para Moto G100 
+
+---
 
 
 ## 13/09/2024 - Dia 7
