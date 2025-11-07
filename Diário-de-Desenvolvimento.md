@@ -221,7 +221,6 @@
 
 **Presentes:** Luan, Nilton, Gabriel, Alexsandre
 
-
 ---
 
 **Atividades  **
@@ -246,8 +245,7 @@
 | Figura | Descrição | Imagem |
 |:-------|:-----------|:-------|
 | **1** | Falha de compilação com alterações iniciais de rotação | ![Figura 1](https://github.com/user-attachments/assets/934b81c6-00db-4946-b827-8d5f887a427b) |
-| **2** | Problemas com estudos de rotação | ![Figura 2](https://github.com/user-attachments/assets/f92752c4-05c3-4772-b84f-8cb04dd34391
-) |
+| **2** | Problemas com estudos de rotação | ![Figura 2](https://github.com/user-attachments/assets/f92752c4-05c3-4772-b84f-8cb04dd34391) |
 ---
 
 **Próximos Passos**  
