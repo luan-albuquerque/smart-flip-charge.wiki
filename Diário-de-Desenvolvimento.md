@@ -351,6 +351,27 @@
 
 ---
 
- 
+ ## 07/11/2024 - Dia 13
+
+**Presentes:** Gabriel
+
+---
+
+**Atividades  **
+- Atualização do diário de desenvolvimento de dias pouco detalhados (dia 10 e 15 de outubro)
+- Revisão do código e implementações recentes da animação, pós apresentação parcial
+- Avaliação dos requisitos para implementação de versão e temperatura na animação
+
+---
+
+**Problemas Encontrados**   
+- Só um integrante da equipe disponível e presente
+
+---
+
+**Próximos Passos**  
+- Os próximos passos do dia 29 ainda são os próximos passos.
+---
+
  
 
