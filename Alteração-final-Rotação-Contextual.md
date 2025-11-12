@@ -59,7 +59,7 @@ try {
 /* FIM DA IMPLEMENTAÇÃO CUSTOMIZADA */
 ```
 
-### 1.2 `frameworks/base/packages/SystemUI/src/com/android/systemui/shared/rotation/RotationButtonController.java`
+### 1.2 `frameworks/base/packages/SystemUI/shared/src/com/android/systemui/shared/rotation/RotationButtonController.java`
 
 Este arquivo é modificado para:
 
