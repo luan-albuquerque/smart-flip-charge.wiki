@@ -1,6 +1,6 @@
 # Detecção de App de Mídia e Gatilho de Rotação
 
-> O objetivo desta modificação é monitorar o AOSP para detectar quando um aplicativo de vídeo específico (neste exemplo, `com.example.videoapp`) inicia a reprodução de mídia. Ao detectar o app, o sistema dispara um *broadcast Intent* customizado (`com.meu.device.ACTION_ROTATION_SUGGESTION`), que pode ser usado por outros componentes do sistema para reagir a esse evento.
+ O objetivo desta modificação é monitorar o AOSP para detectar quando um aplicativo de vídeo específico (neste exemplo, `com.example.videoapp`) inicia a reprodução de mídia. Ao detectar o app, o sistema dispara um *broadcast Intent* customizado (`com.meu.device.ACTION_ROTATION_SUGGESTION`), que pode ser usado por outros componentes do sistema para reagir a esse evento.
 
 -----
 
