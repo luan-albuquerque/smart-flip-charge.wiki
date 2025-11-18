@@ -372,6 +372,10 @@
 **Próximos Passos**  
 - Os próximos passos do dia 29 ainda são os próximos passos.
 ---
+## 17/11/2025
 
+**Presentes:** Alexandre, Gabriel e Suelen
+
+ - Hoje tivemos vários diálogos sobre a implementação e alguns descartes da aplicação, uma é a saída da da temperatura da tela, e outra pode ser a saída da data.
  
 
