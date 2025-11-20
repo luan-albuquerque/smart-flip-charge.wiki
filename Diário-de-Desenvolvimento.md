@@ -372,10 +372,25 @@
 **Próximos Passos**  
 - Os próximos passos do dia 29 ainda são os próximos passos.
 ---
+
+## 14/11/2025
+
+**Presentes:** Gabriel
+
+ - Teste bem sucedido do intent de rotação enquanto no modo retrato, e instalação de app de vídeo. Falta somente o trigger.
+
+
 ## 17/11/2025
 
 **Presentes:** Alexandre, Gabriel e Suelen
 
  - Hoje tivemos vários diálogos sobre a implementação e alguns descartes da aplicação, uma é a saída da da temperatura da tela, e outra pode ser a saída da data.
+ - Descoberto o arquivo exato da fonte utilizada na animação de carregamento, e que o seu formato é duas linhas de ascii, na ordem. Serão adicionadas novos chars e a fonte atual será substituida para customização.
  
 
+## 19/11/2025
+
+**Presentes:** Luan e Gabriel
+
+ - Foi feito um novo arquivo de percent_font.png, com a nova fonte e novos chars, porém ao subir imagem, a imagem fica toda preta, como se o processo que lê o png tivesse falhado. Claramente não é o tamanho, pois isso foi averiguado. Talvez o formato da foto feita pelo GIMP.
+ 
