@@ -394,3 +394,14 @@
 
  - Foi feito um novo arquivo de percent_font.png, com a nova fonte e novos chars, porém ao subir imagem, a imagem fica toda preta, como se o processo que lê o png tivesse falhado. Claramente não é o tamanho, pois isso foi averiguado. Talvez o formato da foto feita pelo GIMP.
  
+
+## 
+
+## 21/11/2025
+
+**Presentes:** Gabriel
+
+ - Removida camada de transparência do novo percent_font.png, fonte utilizada na animação de pré-boot. Agora a fonte tem um novo e belo visual.
+ 
+
+## 
