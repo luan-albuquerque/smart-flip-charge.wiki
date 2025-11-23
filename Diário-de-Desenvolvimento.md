@@ -16,7 +16,7 @@
 
 
 
-## 29/09/2024 - Dia 1 
+## 29/09/2025 - Dia 1 
 
 **Presentes:**  
 
@@ -53,9 +53,9 @@
 - Entender se o arquivo suspeito encontrado na primeira pesquisa faz o comportamento de rotacao.
 
 
-## 01/09/2024 - Dia 2
+## 01/10/2025 - Dia 2
 
-**Presentes:** Gabriel, Nilton
+**Presentes:** Gabriel, Nilton, Hellmut
 **Atividades:**
 - Configuração inicial do ambiente
 - Tentativa de build do LineageOS
@@ -92,9 +92,9 @@
 
 
 
-## 03/09/2024 - Dia 3
+## 03/10/2025 - Dia 3
 
-**Presentes:** Luan
+**Presentes:** Luan, Hellmut
 **Atividades:**
 
 
@@ -125,9 +125,9 @@
 
 
 
-## 06/09/2024 - Dia 4
+## 06/10/2025 - Dia 4
 
-**Presentes:** Luan, Nilton, Gabriel, Alexsandre
+**Presentes:** Luan, Nilton, Gabriel, Alexandre, Hellmut
 **Atividades:**
 - Modificar e Realizar testes de Binário Charger
    - Crie uma nova função utilizando ferramentas do minui gr_text para exibir dados de texto ao carregar
@@ -172,16 +172,16 @@
 -
 
 
-## 08/10/2024 - Dia 5
+## 08/10/2025 - Dia 5
 
-**Presentes:** Luan, Nilton, Gabriel, Alexsandre
+**Presentes:** Luan, Nilton, Gabriel, Alexandre, Hellmut
 
  - Teste de implementação no device
 
 
-## 10/10/2024 - Dia 6
+## 10/10/2025 - Dia 6
 
-**Presentes:** Luan, Nilton, Gabriel, Alexsandre
+**Presentes:** Luan, Nilton, Gabriel, Alexandre, Hellmut
 
 ---
 
@@ -212,14 +212,14 @@
 ---
 
 
-## 13/09/2024 - Dia 7
+## 13/10/2025 - Dia 7
 
 **Presentes:** Suelen
 
 
-## 15/10/2024 - Dia 8
+## 15/10/2025 - Dia 8
 
-**Presentes:** Luan, Nilton, Gabriel, Alexsandre
+**Presentes:** Luan, Nilton, Gabriel, Alexandre
 
 ---
 
@@ -254,20 +254,20 @@
 
 ---
 
-## 17/10/2024 - Dia 9
+## 17/10/2025 - Dia 9
 
-**Presentes:** Luan, Nilton, Gabriel, 
+**Presentes:** Luan, Nilton, Gabriel, Hellmut
 
  - Teste de implementação no device
 
 
-## 20/10/2024 - Dia 10
+## 20/10/2025 - Dia 10
 
 **Presentes:**  
 
 
 
-## 22/10/2024 - Dia 11 
+## 22/10/2025 - Dia 11 
 
 **Presentes:** Luan, Suelen, Gabriel, Nilton  
 
@@ -305,7 +305,7 @@
 - Recompilar e testar novamente para validar as correções.  
 
 
-## 29/10/2024 - Dia 12
+## 29/10/2025 - Dia 12
 
 **Presentes:** Luan, Suelen, Gabriel, Nilton  
 
@@ -351,7 +351,7 @@
 
 ---
 
- ## 07/11/2024 - Dia 13
+ ## 07/11/2025 - Dia 13
 
 **Presentes:** Gabriel
 
@@ -375,7 +375,7 @@
 
 ## 14/11/2025
 
-**Presentes:** Gabriel
+**Presentes:** Gabriel, Hellmut
 
  - Teste bem sucedido do intent de rotação enquanto no modo retrato, e instalação de app de vídeo. Falta somente o trigger.
 
@@ -399,7 +399,7 @@
 
 ## 21/11/2025
 
-**Presentes:** Gabriel
+**Presentes:** Gabriel, Hellmut
 
  - Removida camada de transparência do novo percent_font.png, fonte utilizada na animação de pré-boot. Agora a fonte tem um novo e belo visual.
  
