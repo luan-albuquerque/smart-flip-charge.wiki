@@ -419,10 +419,6 @@
 
  - Removida camada de transparência do novo percent_font.png, fonte utilizada na animação de pré-boot. Agora a fonte tem um novo e belo visual.
 
-**NILTON**
 
-**Atividades:**
-
-* Teste no dispositivo do trigger dado o appvideo
 
 ## 
