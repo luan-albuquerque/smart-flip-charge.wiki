@@ -362,6 +362,12 @@
 - Revisão do código e implementações recentes da animação, pós apresentação parcial
 - Avaliação dos requisitos para implementação de versão e temperatura na animação
 
+**NILTON**
+
+**Atividades:**
+
+* implementação do trigger dado a classe encontrada: https://cs.android.com/android/platform/superproject/+/android-latest-release:frameworks/base/services/core/java/com/android/server/media/metrics/MediaMetricsManagerService.java?q=MediaMetricsManagerService&ss=android%2Fplatform%2Fsuperproject
+
 ---
 
 **Problemas Encontrados**   
@@ -379,6 +385,11 @@
 
  - Teste bem sucedido do intent de rotação enquanto no modo retrato, e instalação de app de vídeo. Falta somente o trigger.
 
+**NILTON**
+
+**Atividades:**
+
+* Tirar duvidas se a versão do android dispara classes diferentes em um aplicativo de video.
 
 ## 17/11/2025
 
@@ -393,7 +404,12 @@
 **Presentes:** Luan e Gabriel
 
  - Foi feito um novo arquivo de percent_font.png, com a nova fonte e novos chars, porém ao subir imagem, a imagem fica toda preta, como se o processo que lê o png tivesse falhado. Claramente não é o tamanho, pois isso foi averiguado. Talvez o formato da foto feita pelo GIMP.
- 
+
+**NILTON**
+
+**Atividades:**
+
+* Teste no dispositivo se rotaciona com a intent disparada.
 
 ## 
 
@@ -402,6 +418,11 @@
 **Presentes:** Gabriel, Hellmut
 
  - Removida camada de transparência do novo percent_font.png, fonte utilizada na animação de pré-boot. Agora a fonte tem um novo e belo visual.
- 
+
+**NILTON**
+
+**Atividades:**
+
+* Teste no dispositivo do trigger dado o appvideo
 
 ## 
