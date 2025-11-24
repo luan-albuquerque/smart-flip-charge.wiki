@@ -1,1 +1,1 @@
-Texto
+* A ideia era exibir cores diferentes durante o carregamento, de acordo com os níveis de bateria. Um dos principais desafios foi identificar a camada correta e o local exato onde a alteração deveria ser feita. Após isso, a implementação foi realizada e, em seguida, testada para verificar se a função estava sendo acionada corretamente.
