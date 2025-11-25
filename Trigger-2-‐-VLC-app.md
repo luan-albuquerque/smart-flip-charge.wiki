@@ -50,9 +50,6 @@ if (mRequest.activityInfo == null) {
 **Insira o código abaixo logo após o fechamento da chave `}` do bloco acima:**
 
 ```java
-// =========================================================================
-// INÍCIO MODIFICAÇÃO - PROJETO UNIVERSITÁRIO (Detecção de Vídeo VLC)
-// =========================================================================
 
 // Verifica se a Intent possui um componente alvo definido após o resolveActivity
 if (mRequest.intent != null && mRequest.intent.getComponent() != null) {
