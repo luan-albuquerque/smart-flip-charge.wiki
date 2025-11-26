@@ -190,7 +190,7 @@ Este é o coração da lógica. Quando o sistema sugere uma rotação, verificam
             Log.i(TAG, "Auto-aceite: Rotacionando automaticamente para " + rotation);
             
             // Aceita a rotação sugerida
-            setRotationLockedAtAngle(mLastRotationSuggestion);
+            setRotationLockedAtAngle(mLastRotationSuggestion,"string");
             
             // Log o evento
             mUiEventLogger.log(RotationButtonEvent.ROTATION_SUGGESTION_ACCEPTED);
