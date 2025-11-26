@@ -46,3 +46,23 @@ void test_29_percent() {
 }
 
 ---
+
+![Image](https://github.com/user-attachments/assets/04309832-5050-4bf3-b7b7-ba92b068c7b1)
+
+A integração foi bem sucedida, essa é a parte do código correspondente a função:
+Essa versão final de como o ficou, depois de mudanças no PNG.
+cor 🟡 verde limão
+
+void test_64_percent() {
+    animation anim;
+    anim.cur_level = 64;
+    
+    // CÁLCULO:
+    // t = (64 - 50) / 15 = 0.933
+    // R: 255 + (-77)*0.933 = 183
+    // G: 255
+    // B: 0
+    
+    // VERIFICAÇÕES:
+    // ✅ Cor: RGB(183, 255, 0) - Quase verde limão
+}
